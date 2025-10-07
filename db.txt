@@ -1,0 +1,25 @@
+Everest;Nepal/China;8848
+K2;Pakistan/China;8611
+Kangchenjunga;Nepal/India;8586
+Lhotse;Nepal/China;8516
+Makalu;Nepal/China;8485
+Cho Oyu;Nepal/China;8188
+Dhaulagiri I;Nepal;8167
+Manaslu;Nepal;8163
+Nanga Parbat;Pakistan;8126
+Annapurna I;Nepal;8091
+Gasherbrum I;Pakistan/China;8080
+Broad Peak;Pakistan/China;8051
+Gasherbrum II;Pakistan/China;8035
+Shishapangma;China;8027
+Mount McKinley (Denali);USA;6190
+Aconcagua;Argentina;6961
+Mount Kilimanjaro;Tanzania;5895
+Puncak Jaya (Carstensz Pyramid);Indonesia;4884
+Vinson Massif;Antarctica;4892
+Mont Blanc;France/Italy;4808
+Mount Kosciuszko;Australia;2228
+Mount Rainier;USA;4392
+Matterhorn;Switzerland/Italy;4478
+Mount Fuji;Japan;3776
+
