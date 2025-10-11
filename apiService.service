@@ -1,0 +1,13 @@
+[Unit]
+Description=Handshake and Simple API
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/socat TCP-LISTEN:4242,fork EXEC:/usr/bin/apiServer.sh
+Restart=always
+RestartSec=3
+StandardOutput=append:/var/log/apiServer.log
+StandardError=append:/var/log/apiServer.log
+
+[Install]
+WantedBy=multi-user.target
