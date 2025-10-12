@@ -1,0 +1,14 @@
+Link on my chat: https://chatgpt.com/share/68eb46a3-8cdc-8012-9a58-4149bfc528b1
+Prompts:
+1. create me "database" that will contain 25 records with such structure: Mount;Country;Height. divide evrth by semicolumn
+2. i am making a custom handhake protocol, and somehow I (now from server side) need to receive and log msgs from the clients side. what is the best approach?
+2.2. i am making a bash script simple custom handshake
+2.3. i am about to make it as a separate function
+3. i want to make such design for server side: separate function for sending message and logging, separate for reading and logging, and then a handshake. dont write a script for me, just tell me how to make read and log part
+4. how can i write regulars as in python in bash? eg. i need to check if i am receiving ip
+5. i need to create a bash script for client side that perform handshake to that server and in case of success it should allow user to perform commands from apiServer API. i do not really understand how to perform commands from apiServer (my another bash script where I implemented them). do not write a code, but more explain
+5.2. okay give me a hint how to implement it
+5.3. what stands for "&3"
+5.4. so i can put any number instead of 3?
+6. how to write .service files? give me basic properties I could need
+7. if i need service will be running on TCP port 4242?
