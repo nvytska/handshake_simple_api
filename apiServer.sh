@@ -2,7 +2,7 @@
 set -euo pipefail 
 
 LOGS="/var/log/apiServer.log"
-DB="./db.txt"
+DB="/usr/bin/db.txt"
 
 send_and_log(){
 	echo "$1"
@@ -25,7 +25,7 @@ handshake(){
 		exit 1
 	fi 
 	
-	send_and_log "Hello! Your IP"
+	send_and_log "Hello! Your IP?"
 
 	msg=$(receive_and_log)
 	if ! [[ "$msg" =~ ^([0-9]{1,3}\.){3}[0-9]{1,3}$ ]]; then
@@ -41,7 +41,7 @@ handshake(){
 		exit 1
 	fi 
 
-	send_and_log "Ready"
+	send_and_log "Ready."
 }
 
 GetMountsHigherThan(){
@@ -49,24 +49,25 @@ GetMountsHigherThan(){
 	results=$(awk -F';' -v h="$1" '$3 > h {print  $1 ";" $2 ";" $3}' "$DB")
 
 	if [[ -z "$results" ]]; then
-	 	echo "0"
-    	echo "No data"
+	 	send_and_log "0"
+    	send_and_log "No data"
 	else
 		local count
 		count=$(echo "$results" | wc -l)
-		echo "$count"
-		echo "$results"
+		send_and_log "$count"
+		send_and_log "$results"
 	fi
 }
 GetMountInfo(){
+	local mount="$*"
 	local result
-	result=$(grep -i "^$1;" "$DB")
+	result=$(grep -i "^$mount;" "$DB")
 	if [[ -z "$result" ]]; then
-		echo "0"
-		echo "No data"
+		send_and_log "0"
+		send_and_log "No data"
   	else
-		echo "1"
-		echo "$result"
+		send_and_log "1"
+		send_and_log "$result"
   	fi
 }
 
@@ -84,12 +85,12 @@ main(){
                 ;;
             GetMountsHigherThan*)
                 local h
-                h=$(echo "$cmd" | awk '{print $2}')
+                h=$(echo "$cmd" | cut -d' ' -f2)
                 GetMountsHigherThan "$h"
                 ;;
             GetMountInfo*)
                 local name
-                name=$(echo "$cmd" | awk '{print $2}')
+                name=$(echo "$cmd" | cut -d' ' -f2-)
                 GetMountInfo "$name"
                 ;;
             *)

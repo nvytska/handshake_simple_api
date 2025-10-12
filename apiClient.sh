@@ -47,7 +47,7 @@ handshake(){
 }
 
 main(){
-    
+
     while true; do
         read -rp ">" cmd
         echo "$cmd" >&3
@@ -56,8 +56,8 @@ main(){
             echo "$response"
             break
         fi
-        echo "$response"
         if [[ "$response" =~ ^[0-9]+$ ]]; then
+            echo "$response"
             count=$response
             if (( count == 0 )); then
                 read -r line <&3
@@ -71,6 +71,7 @@ main(){
         else
             echo "$response"
         fi
+        
     done
 }
 
