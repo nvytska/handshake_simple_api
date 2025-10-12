@@ -12,3 +12,5 @@ Prompts:
 5.4. so i can put any number instead of 3?
 6. how to write .service files? give me basic properties I could need
 7. if i need service will be running on TCP port 4242?
+8. i am testing my servive and in logs have such error: RECEIVE: GetMountInfo Broad Peak 2025/10/12 06:49:34 socat[5489] W waitpid(): child 5490 exited with status 1 what can it be?
+9. how to make a func receive 2+ words?
